@@ -1,23 +1,18 @@
-/* style.css - the design for ALL pages. Colours are at the top. */
-
-/* ============ 1. COLOURS (change them here) ============ */
-/* Theme: dark - black, charcoal, red and white */
 :root {
-  --bg: #0a0a0a;        /* page background (black) */
-  --card: #151515;      /* card background (charcoal) */
-  --text: #f2f2f2;      /* main text (white) */
-  --soft: #a3a3a3;      /* lighter text (grey) */
-  --line: #2a2a2a;      /* borders */
-  --main: #da291c;      /* main colour (red) */
-  --extra: #3a0805;     /* deep dark red, used for gradients */
-  --on-main: #ffffff;   /* text written on top of the red */
-  --dark: #000000;      /* header, footer and music bar */
+  --bg: #0a0a0a;       
+  --card: #151515;    
+  --text: #f2f2f2;    
+  --soft: #a3a3a3;   
+  --line: #2a2a2a;     
+  --main: #da291c;     
+  --extra: #3a0805;    
+  --on-main: #ffffff;   
+  --dark: #000000;     
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
-/* ============ 2. BASIC STYLE ============ */
 * { box-sizing: border-box; margin: 0; }
 html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--text); font-family: 'Poppins', Arial, sans-serif; line-height: 1.7; }
@@ -29,7 +24,6 @@ section { padding: 50px 20px 60px; }
 .wrap { max-width: 1050px; margin: 0 auto; }
 .tag { display: inline-block; margin-bottom: 10px; padding: 2px 14px; border-radius: 20px; background: var(--main); color: var(--on-main); font-size: .8rem; font-weight: 600; }
 
-/* ============ 3. HEADER (menu + clock + theme) ============ */
 header {
   position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
@@ -43,7 +37,6 @@ nav a:hover, nav a.active { background: var(--main); color: var(--on-main); }
 #time { display: block; font-size: 1.1rem; font-weight: 600; color: #ffffff; }
 
 
-/* ============ 4. INDEX (home) ============ */
 .hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 30px; align-items: center; min-height: 70vh; }
 .hero h1 { font-size: 3.6rem; }
 .hero h1 span { color: var(--main); }
@@ -62,7 +55,6 @@ nav a:hover, nav a.active { background: var(--main); color: var(--on-main); }
 }
 .button:hover { background: #ffffff; color: #111111; }
 
-/* social media buttons: icon is in the middle of each box */
 .social { display: flex; justify-content: center; gap: 12px; margin-top: 18px; }
 .social a {
   width: 54px; height: 54px; display: flex; align-items: center; justify-content: center;
@@ -72,21 +64,19 @@ nav a:hover, nav a.active { background: var(--main); color: var(--on-main); }
 .social svg { width: 24px; height: 24px; }
 .find { text-align: center; color: var(--soft); margin-top: 20px; }
 
-/* ============ 5. BACKGROUND ============ */
-/* biodata box: label on the left, value on the right */
 .biodata-box { margin-bottom: 40px; }
 .biodata { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
 .bio-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
 .bio-row span { color: var(--soft); font-size: .92rem; }
 .bio-row b { text-align: right; }
-/* section title inside the page (red line under it) */
+
 .sec { margin: 44px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--main); }
-/* hobby cards */
+
 .hobbies { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
 .hobby { padding: 18px 10px; text-align: center; font-weight: 600; background: var(--card); border: 1px solid var(--line); border-radius: 16px; transition: transform .2s, border-color .2s; }
 .hobby span { display: block; margin-bottom: 4px; font-size: 2rem; }
 .hobby:hover { transform: translateY(-4px); border-color: var(--main); }
-/* favourites */
+
 .favs { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
 .fav { padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--main); border-radius: 14px; }
 .fav small { display: block; color: var(--soft); font-size: .85rem; }
@@ -103,7 +93,6 @@ nav a:hover, nav a.active { background: var(--main); color: var(--on-main); }
 .skill meter::-moz-meter-bar { background: var(--main); border-radius: 8px; }
 .tools span { display: inline-block; margin: 4px 4px 0 0; padding: 4px 14px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); font-size: .9rem; }
 
-/* ============ 6. ACHIEVEMENT (a simple list) ============ */
 .list { list-style: none; padding: 0; display: grid; gap: 12px; }
 .list li { border-left: 5px solid var(--main) !important; display: flex; gap: 16px; align-items: flex-start; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
 .icon { font-size: 2rem; }
@@ -111,9 +100,8 @@ nav a:hover, nav a.active { background: var(--main); color: var(--on-main); }
 .list small { color: var(--main); font-weight: 600; }
 .list p { color: var(--soft); font-size: .92rem; }
 
-/* ============ 7. GALLERY (pictures and one video) ============ */
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.tile {                      /* every picture and video is the same size */
+.tile {                     
   aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden;
   display: flex; align-items: center; justify-content: center;
   font-size: 2.4rem; background: linear-gradient(135deg, var(--main), var(--extra));
@@ -123,13 +111,12 @@ nav a:hover, nav a.active { background: var(--main); color: var(--on-main); }
 .group { margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--main); }
 .group:first-of-type { margin-top: 0; }
 
-/* ---- the video card (one featured video) ---- */
 .video-card { max-width: 860px; margin: 0 auto; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 18px 40px rgba(218, 41, 28, .22); }
 .video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: linear-gradient(135deg, var(--main), #4a0804); }
 .video-frame video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; object-fit: contain; }
 .video-empty { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 20px; color: white; text-align: center; }
-.video-frame.empty video { display: none; }          /* no video file yet: hide the player ... */
-.video-frame.empty .video-empty { display: flex; }   /* ... and show this nice placeholder */
+.video-frame.empty video { display: none; }         
+.video-frame.empty .video-empty { display: flex; }   
 .play-icon { width: 78px; height: 78px; margin-bottom: 8px; display: grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, .2); border: 2px solid #ffffff; color: #ffffff; font-size: 2rem; padding-left: 6px; }
 .video-empty small { opacity: .85; }
 .video-info { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 16px 6px 4px; }
@@ -137,12 +124,11 @@ nav a:hover, nav a.active { background: var(--main); color: var(--on-main); }
 .video-info p { color: var(--soft); font-size: .95rem; }
 .video-tags span { display: inline-block; margin: 0 0 6px 6px; padding: 4px 14px; border: 1px solid var(--line); border-radius: 20px; background: var(--bg); font-size: .85rem; }
 
-/* ============ 8. CONTACT (organised in boxes) ============ */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
 .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
 .box h3 { margin-bottom: 14px; font-size: 1.2rem; }
 .box.wide { grid-column: 1 / -1; }
-.row {                       /* one clickable line: icon + name + action */
+.row {                       
   display: flex; align-items: center; gap: 14px; margin-bottom: 10px; padding: 12px 14px;
   border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); text-decoration: none;
 }
@@ -155,7 +141,6 @@ nav a:hover, nav a.active { background: var(--main); color: var(--on-main); }
 .ico { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: var(--card); font-size: 1.3rem; }
 .ico svg { width: 22px; height: 22px; }
 
-/* ============ 9. MUSIC (one song, fixed at the bottom of EVERY page) ============ */
 body { padding-bottom: 70px; }
 .music-bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
@@ -165,10 +150,9 @@ body { padding-bottom: 70px; }
 }
 .music-bar audio { height: 36px; max-width: 100%; }
 
-/* ============ 10. FOOTER ============ */
+
 footer { margin-top: 20px; padding: 20px; text-align: center; background: var(--dark); color: #d4d4d4; font-size: .9rem; border-top: 3px solid var(--main); }
 
-/* ============ 11. PHONE SIZE ============ */
 @media (max-width: 800px) {
   .hero, .two, .contact-grid, .biodata { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
@@ -177,12 +161,10 @@ footer { margin-top: 20px; padding: 20px; text-align: center; background: var(--
 }
 
 
-/* ============ NEW: clock label, footer ============ */
 .now { display: block; font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; opacity: .75; }
 footer p { margin: 3px 0; }
 footer .copy { margin-top: 8px; font-size: .8rem; opacity: .7; }
 
-/* ============ NEW: BIG QUOTE (Background page) ============ */
 .bigquote {
   position: relative; overflow: hidden; margin: 44px 0 0; padding: 56px 36px 48px;
   border-radius: 26px; text-align: center; color: #ffffff;
@@ -192,10 +174,8 @@ footer .copy { margin-top: 8px; font-size: .8rem; opacity: .7; }
 .bigquote p { position: relative; font-size: clamp(1.7rem, 5vw, 3.2rem); font-weight: 700; line-height: 1.25; }
 .bigquote cite { display: block; margin-top: 18px; font-style: normal; font-size: 1.05rem; opacity: .8; }
 
-/* ============ NEW: SKILLS page ============ */
 .hobby small { display: block; margin-top: 4px; font-weight: 400; font-size: .8rem; color: var(--soft); }
 
-/* ============ NEW: ACHIEVEMENT MILESTONE (timeline) ============ */
 .milestones { list-style: none; margin: 0; padding: 0; position: relative; }
 .milestones::before { content: ""; position: absolute; left: 8px; top: 6px; bottom: 6px; width: 3px; background: var(--line); }
 .milestones li { position: relative; padding-left: 40px; margin-bottom: 22px; }
@@ -205,13 +185,12 @@ footer .copy { margin-top: 8px; font-size: .8rem; opacity: .7; }
 .mcard small { color: var(--main); font-weight: 600; }
 .mcard p { color: var(--soft); font-size: .92rem; }
 
-/* ============ NEW: LANDSCAPE GALLERY ============ */
 .group { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 44px 0 18px; padding-bottom: 10px; font-size: 1.25rem; }
 .group small { color: var(--soft); font-size: .85rem; font-weight: 400; }
 .gallery.landscape { grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .landscape .tile {
   position: relative; aspect-ratio: 16 / 9; border-radius: 18px; color: var(--soft);
-  background: var(--card); border: 2px dashed var(--line);      /* empty template look */
+  background: var(--card); border: 2px dashed var(--line);   
   box-shadow: 0 8px 20px rgba(0, 0, 0, .25); transition: transform .3s, box-shadow .3s, border-color .3s;
 }
 .landscape .tile .ph { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 2.2rem; line-height: 1.3; }
@@ -223,7 +202,6 @@ footer .copy { margin-top: 8px; font-size: .8rem; opacity: .7; }
 .landscape .tile:hover img { transform: scale(1.06); }
 .video-card { max-width: none; margin: 0; }
 
-/* ============ NEW: CONTACT cards ============ */
 .contact-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 8px; }
 .contact-cards.three { grid-template-columns: repeat(3, 1fr); }
 .ccard {
